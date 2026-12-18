@@ -1,0 +1,27 @@
+
+[
+    {
+        "title": "Python Developer Fresher",
+        "company": "ABC Technologies",
+        "location": "Bangalore",
+        "experience": "Fresher",
+        "description": "Python, SQL and Django",
+        "job_url": "https://example.com/job/101"
+    },
+    {
+        "title": "Data Analyst Intern",
+        "company": "XYZ Solutions",
+        "location": "Hyderabad",
+        "experience": "0 years",
+        "description": "Excel, SQL and Power BI",
+        "job_url": "https://example.com/job/102"
+    },
+    {
+        "title": "Senior Java Developer",
+        "company": "Test Company",
+        "location": "Mumbai",
+        "experience": "5 years",
+        "description": "Java development",
+        "job_url": "https://example.com/job/103"
+    }
+]
